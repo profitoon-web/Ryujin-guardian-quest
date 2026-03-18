@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060714"/>
+      <stop offset="100%" stop-color="#0A1030"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF5CC"/>
+      <stop offset="40%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="40%">
+      <stop offset="0%" stop-color="rgba(255,215,0,0.15)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    <radialGradient id="eyeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#39FF14"/>
+      <stop offset="60%" stop-color="#39FF14" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="80" fill="url(#bg)"/>
+  <!-- Aura glow -->
+  <circle cx="256" cy="230" r="200" fill="url(#glow)"/>
+  <!-- Dragon body — S-curve serpentine -->
+  <path d="M256 140 
+    C 300 140, 350 170, 360 220 
+    C 370 270, 330 310, 280 320 
+    C 230 330, 200 370, 220 400 
+    C 240 430, 280 440, 310 420 
+    C 340 400, 330 370, 310 360"
+    fill="none" stroke="url(#gold)" stroke-width="28" stroke-linecap="round"/>
+  <!-- Head -->
+  <ellipse cx="256" cy="135" rx="38" ry="30" fill="url(#gold)"/>
+  <!-- Snout -->
+  <ellipse cx="280" cy="130" rx="18" ry="12" fill="#DAA520"/>
+  <!-- Horns -->
+  <path d="M235 115 C 225 85, 215 70, 225 55" fill="none" stroke="#C0A060" stroke-width="5" stroke-linecap="round"/>
+  <path d="M248 108 C 245 80, 240 65, 248 50" fill="none" stroke="#C0A060" stroke-width="4" stroke-linecap="round"/>
+  <path d="M270 112 C 280 85, 290 72, 282 55" fill="none" stroke="#C0A060" stroke-width="5" stroke-linecap="round"/>
+  <path d="M260 107 C 265 82, 270 67, 264 52" fill="none" stroke="#C0A060" stroke-width="4" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <circle cx="247" cy="128" r="6" fill="url(#eyeGlow)"/>
+  <circle cx="265" cy="128" r="6" fill="url(#eyeGlow)"/>
+  <ellipse cx="247" cy="128" rx="2" ry="5" fill="#000" opacity="0.6"/>
+  <ellipse cx="265" cy="128" rx="2" ry="5" fill="#000" opacity="0.6"/>
+  <!-- Whiskers -->
+  <path d="M290 125 C 310 115, 330 118, 350 108" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  <path d="M290 135 C 310 140, 330 138, 350 145" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  <!-- Tail flame -->
+  <circle cx="310" cy="358" r="8" fill="#FFD700" opacity="0.6"/>
+  <circle cx="312" cy="356" r="5" fill="#FFF5CC" opacity="0.4"/>
+  <!-- Scale highlights on body -->
+  <circle cx="340" cy="210" r="3" fill="#FFF5CC" opacity="0.3"/>
+  <circle cx="310" cy="280" r="3" fill="#FFF5CC" opacity="0.25"/>
+  <circle cx="240" cy="350" r="3" fill="#FFF5CC" opacity="0.2"/>
+  <circle cx="270" cy="400" r="2.5" fill="#FFF5CC" opacity="0.2"/>
+  <!-- Title text -->
+  <text x="256" y="480" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="36" fill="url(#gold)" letter-spacing="4">RYUJIN</text>
+</svg>

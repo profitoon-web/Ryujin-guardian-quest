@@ -1,0 +1,20 @@
+{
+  "name": "RyuJin Guardian Quest",
+  "short_name": "RyuJin",
+  "description": "Free-to-play dragon runner for the RyuJin ($RYU) community. Play, burn, ascend.",
+  "start_url": "/ryujin-guardian-quest/",
+  "scope": "/ryujin-guardian-quest/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#060714",
+  "theme_color": "#FFD700",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "icons/icon-512.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
